@@ -1,0 +1,5 @@
+-cp src
+-L heaps
+-js hello.js
+-main Main
+-debug
