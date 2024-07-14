@@ -1,0 +1,62 @@
+
+WolfWalk.png
+size: 2048,512
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+frame0000
+  rotate: false
+  xy: 2, 2
+  size: 128, 256
+  orig: 128, 256
+  offset: 0, 0
+  index: -1
+frame0001
+  rotate: false
+  xy: 132, 2
+  size: 128, 256
+  orig: 128, 256
+  offset: 0, 0
+  index: -1
+frame0002
+  rotate: false
+  xy: 262, 2
+  size: 128, 256
+  orig: 128, 256
+  offset: 0, 0
+  index: -1
+frame0003
+  rotate: false
+  xy: 392, 2
+  size: 128, 256
+  orig: 128, 256
+  offset: 0, 0
+  index: -1
+frame0004
+  rotate: false
+  xy: 522, 2
+  size: 128, 256
+  orig: 128, 256
+  offset: 0, 0
+  index: -1
+frame0005
+  rotate: false
+  xy: 652, 2
+  size: 128, 256
+  orig: 128, 256
+  offset: 0, 0
+  index: -1
+frame0006
+  rotate: false
+  xy: 782, 2
+  size: 128, 256
+  orig: 128, 256
+  offset: 0, 0
+  index: -1
+frame0007
+  rotate: false
+  xy: 912, 2
+  size: 128, 256
+  orig: 128, 256
+  offset: 0, 0
+  index: -1

@@ -1,3 +1,5 @@
+-L tweenx
+-L assertion
 -cp src
 -L heaps
 -js hello.js
